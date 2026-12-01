@@ -1,0 +1,12 @@
+Editor: 6000.4.10f1
+Target: StandaloneWindows64
+Result: Succeeded
+Errors: 0
+Warnings: 2
+Size: 104075182 bytes
+Player started and stayed alive for 10s: True
+Startup exception or shader-error matches: 0
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA GeForce GTX 1660 Ti (ID=0x2182)

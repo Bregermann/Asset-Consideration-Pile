@@ -1,0 +1,13 @@
+mode,sampledFrames,medianFrameMs,p95FrameMs,medianGpuMs,gpuSamples,medianMainThreadMs,mainThreadSamples,maxSampledDisplacement,flatFloorHit,sceneryColliderCount,walkEndZ,maxPlayerY
+Baseline,60,7.752,11.748,3.213,38,1.603,60,0.000,True,0,0.000,0.080
+ClassicRunner_Z_Positive,60,7.378,11.718,3.252,43,1.849,60,31.623,True,0,12.083,1.163
+LittlePlanet_Y,60,8.492,13.491,2.187,40,1.719,60,18.928,True,0,12.083,1.163
+CylindricalTower_Z,60,8.252,12.876,2.408,47,2.055,60,18.928,True,0,12.083,1.163
+CylindricalRolloff_Z,60,8.639,13.360,2.588,39,1.708,60,18.928,True,0,12.083,1.163
+SpiralHorizontal_Z_Positive,60,8.304,11.500,2.502,44,1.670,60,16.024,True,0,12.083,1.163
+SpiralHorizontalDouble_Z,60,7.690,12.960,1.181,44,1.899,60,74.262,True,0,12.083,1.163
+SpiralHorizontalRolloff_Z,60,9.151,10.854,4.082,41,1.539,60,15.671,True,0,12.083,1.163
+SpiralVertical_Z_Positive,60,8.176,11.471,0.180,41,1.681,60,15.089,True,0,12.083,1.163
+SpiralVerticalDouble_Z,60,8.140,13.270,0.807,41,1.782,60,74.328,True,0,12.083,1.163
+SpiralVerticalRolloff_Z,60,8.718,13.721,0.517,40,1.778,60,14.716,True,0,12.083,1.163
+TwistedSpiral_Z_Positive,60,7.714,12.624,2.599,46,1.818,60,32.974,True,0,12.083,1.163

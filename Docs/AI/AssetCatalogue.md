@@ -39,3 +39,7 @@ None at this inventory snapshot.
 ## Mall Sweet Mall
 
 The [Mall Sweet Mall installation report](MallSweetMall/MALL_SWEET_MALL_INSTALLATION_REPORT.md) records the 1998 retail and arcade collection. Start with the [availability manifest](MallSweetMall/MALL_SWEET_MALL_ACP_ASSET_AVAILABILITY.csv) and [TidyCore transfer handoff](MallSweetMall/MALL_SWEET_MALL_READY_FOR_TIDYCORE.md).
+
+## Curved World
+
+[Curved World 2026.1](CurvedWorld/README.md) is verified owned and installed locally in the Universal edition. The studio gallery includes 11 bend-family configurations, PSX-style URP materials, runtime observations and a [selective Rowan transfer](CurvedWorld/ROWAN_TRANSFER.md).

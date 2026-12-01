@@ -1,0 +1,32 @@
+Source enum,Family,Axis and side,Runtime controls,Gallery configuration
+ClassicRunner_X_Positive,ClassicRunner,X_Positive,"Pivot, vertical/horizontal amount and offsets",Source inventory
+ClassicRunner_X_Negative,ClassicRunner,X_Negative,"Pivot, vertical/horizontal amount and offsets",Source inventory
+ClassicRunner_Z_Positive,ClassicRunner,Z_Positive,"Pivot, vertical/horizontal amount and offsets",Included
+ClassicRunner_Z_Negative,ClassicRunner,Z_Negative,"Pivot, vertical/horizontal amount and offsets",Source inventory
+LittlePlanet_X,LittlePlanet,X,"Pivot, curvature and offset",Source inventory
+LittlePlanet_Y,LittlePlanet,Y,"Pivot, curvature and offset",Included
+LittlePlanet_Z,LittlePlanet,Z,"Pivot, curvature and offset",Source inventory
+CylindricalTower_X,CylindricalTower,X,"Pivot, curvature and offset",Source inventory
+CylindricalTower_Z,CylindricalTower,Z,"Pivot, curvature and offset",Included
+CylindricalRolloff_X,CylindricalRolloff,X,"Pivot, curvature and offset",Source inventory
+CylindricalRolloff_Z,CylindricalRolloff,Z,"Pivot, curvature and offset",Included
+SpiralHorizontal_X_Positive,SpiralHorizontal,X_Positive,"Pivot, center, angle and minimum radius",Source inventory
+SpiralHorizontal_X_Negative,SpiralHorizontal,X_Negative,"Pivot, center, angle and minimum radius",Source inventory
+SpiralHorizontal_Z_Positive,SpiralHorizontal,Z_Positive,"Pivot, center, angle and minimum radius",Included
+SpiralHorizontal_Z_Negative,SpiralHorizontal,Z_Negative,"Pivot, center, angle and minimum radius",Source inventory
+SpiralHorizontalDouble_X,SpiralHorizontalDouble,X,"Pivot, two centers, two angles and two minimum radii",Source inventory
+SpiralHorizontalDouble_Z,SpiralHorizontalDouble,Z,"Pivot, two centers, two angles and two minimum radii",Included
+SpiralHorizontalRolloff_X,SpiralHorizontalRolloff,X,"Pivot, center, angle, minimum radius and rolloff",Source inventory
+SpiralHorizontalRolloff_Z,SpiralHorizontalRolloff,Z,"Pivot, center, angle, minimum radius and rolloff",Included
+SpiralVertical_X_Positive,SpiralVertical,X_Positive,"Pivot, center, angle and minimum radius",Source inventory
+SpiralVertical_X_Negative,SpiralVertical,X_Negative,"Pivot, center, angle and minimum radius",Source inventory
+SpiralVertical_Z_Positive,SpiralVertical,Z_Positive,"Pivot, center, angle and minimum radius",Included
+SpiralVertical_Z_Negative,SpiralVertical,Z_Negative,"Pivot, center, angle and minimum radius",Source inventory
+SpiralVerticalDouble_X,SpiralVerticalDouble,X,"Pivot, two centers, two angles and two minimum radii",Source inventory
+SpiralVerticalDouble_Z,SpiralVerticalDouble,Z,"Pivot, two centers, two angles and two minimum radii",Included
+SpiralVerticalRolloff_X,SpiralVerticalRolloff,X,"Pivot, center, angle, minimum radius and rolloff",Source inventory
+SpiralVerticalRolloff_Z,SpiralVerticalRolloff,Z,"Pivot, center, angle, minimum radius and rolloff",Included
+TwistedSpiral_X_Positive,TwistedSpiral,X_Positive,"Angle, curvature, rotation axis and minimum radius; keep pivot at scene origin",Source inventory
+TwistedSpiral_X_Negative,TwistedSpiral,X_Negative,"Angle, curvature, rotation axis and minimum radius; keep pivot at scene origin",Source inventory
+TwistedSpiral_Z_Positive,TwistedSpiral,Z_Positive,"Angle, curvature, rotation axis and minimum radius; keep pivot at scene origin",Included
+TwistedSpiral_Z_Negative,TwistedSpiral,Z_Negative,"Angle, curvature, rotation axis and minimum radius; keep pivot at scene origin",Source inventory

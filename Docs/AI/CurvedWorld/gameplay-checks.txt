@@ -1,0 +1,7 @@
+Frustum boxes intersecting primary frustum: shared mesh-derived 46/46; runtime expanded 46/46.
+Shadow comparison, fixed camera and bend: 146133 of 230400 pixels differ.
+Shared bend two-camera difference: 156182 of 230400 pixels.
+Moving platform proxy: displacement 5.688 m; visual anchor error 0.0000 m; physical ray hit True; displaced-position ray hit same collider False.
+Forced LOD0 versus LOD1 at fixed camera: 26140 of 230400 pixels differ. Automatic thresholds remain based on Unity bounds and must be tuned in destination.
+
+Frustum edge probe using cloned mesh: before False; after vendor bounds helper True; original side 1.00 m; expanded side 3.00 m.

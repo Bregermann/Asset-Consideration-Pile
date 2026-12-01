@@ -1,0 +1,17 @@
+path	guid	controllers	renderers	missing scripts	missing shader slots
+Assets/Amazing Assets/Curved World/Example Scenes/Bend - Classic Runner (X Positive).unity	9513a6995ad7809498e19f9ba2ccd2d6	ClassicRunner_X_Positive #1	165	0	0
+Assets/Amazing Assets/Curved World/Example Scenes/Bend - Cylindrical Rolloff (Z).unity	d57921efd5921bb41a303cd783128176	CylindricalRolloff_Z #1	116	0	4
+Assets/Amazing Assets/Curved World/Example Scenes/Bend - Cylindrical Tower (X).unity	ecfe8fbd30724b7468fb310c55f577bc	CylindricalTower_X #1	1033	0	0
+Assets/Amazing Assets/Curved World/Example Scenes/Bend - Little Planet (Y).unity	f9f195a5cda0d9d478e03f747ffb2e98	LittlePlanet_Y #1	116	0	4
+Assets/Amazing Assets/Curved World/Example Scenes/Bend - Spiral Horizontal Double (X).unity	49116db8a964e2e4faa0607826849fc8	SpiralHorizontalDouble_X #1	954	0	0
+Assets/Amazing Assets/Curved World/Example Scenes/Bend - Spiral Vertical.unity	2c736a98a276b8a46b73be72c59b3b9e	SpiralVertical_X_Positive #1|SpiralVertical_X_Negative #1	330	0	0
+Assets/Amazing Assets/Curved World/Example Scenes/Bend - Twisted Spiral (Corridor).unity	d6361e5dec1e880499a4ba6bc1f06378	TwistedSpiral_X_Positive #1	179	0	0
+Assets/Amazing Assets/Curved World/Example Scenes/Bend - Twisted Spiral (Highway Hills).unity	1541daa66a8ede04f880684cf0510731	TwistedSpiral_X_Positive #1	165	0	0
+Assets/Amazing Assets/Curved World/Example Scenes/Bend - Twisted Spiral (Highway).unity	7eb8cfb025e014f4894886fb10167449	TwistedSpiral_X_Positive #1	165	0	0
+Assets/Amazing Assets/Curved World/Example Scenes/Non - Shader Bending (Scene 1).unity	7d6e5da6389a2f5488b0642e64384f2f	SpiralVertical_X_Positive #1	28	0	0
+Assets/Amazing Assets/Curved World/Example Scenes/Non - Shader Bending (Scene 2).unity	0e8e20ac80a7d1046aa2295d682ff289	LittlePlanet_Y #1	115	0	0
+Assets/Amazing Assets/Curved World/Example Scenes/Tutorial #1 - Introduction.unity	5e7dbfb9aa5bf8d4c9e1e8fc0c181d5a		165	0	0
+Assets/Amazing Assets/Curved World/Example Scenes/Tutorial #2 - Little Planet (part 1).unity	5c0817684aebf10408d2b4cf95e64f99		113	0	2
+Assets/Amazing Assets/Curved World/Example Scenes/Tutorial #3 - Little Planet (part 2) Finished.unity	b7c4a1fac61a9a24da3762f2732a3ded	LittlePlanet_Y #1|LittlePlanet_Y #1	122	0	6
+Assets/Amazing Assets/Curved World/Example Scenes/Tutorial #4 - Multiple Bends Finished.unity	84a2736f0fc38ff45b05de6ea7421205	ClassicRunner_X_Positive #1|SpiralHorizontal_X_Positive #1|CylindricalTower_X #1|SpiralVertical_X_Positive #1	660	0	0
+Assets/Amazing Assets/Curved World/Example Scenes/Tutorial #4 - Multiple Bends.unity	62ae04478b98d3b4fbf65ae6851b36db	ClassicRunner_X_Positive #1	165	0	0

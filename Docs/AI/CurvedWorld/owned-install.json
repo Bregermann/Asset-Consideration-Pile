@@ -1,0 +1,15 @@
+{
+  "assetStoreId": 173251,
+  "publisher": "Amazing Assets",
+  "version": "2026.1",
+  "standaloneEntitlement": true,
+  "bundleId": 196761,
+  "bundleEntitlement": false,
+  "archiveSha256": "e82d4fcdadf6bbe42132be3ac05f0972191e553652cf356cfec63651585b5464",
+  "archiveUnityVersion": "6000.3.0f1",
+  "localAssetRoot": "Assets/Amazing Assets/Curved World",
+  "activePipeline": "Universal",
+  "importedEntries": 1678,
+  "vendorSceneCount": 16,
+  "ownedVerifiedDate": "2026-12-01"
+}
