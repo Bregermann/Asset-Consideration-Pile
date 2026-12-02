@@ -1,0 +1,26 @@
+Play Mode keyboard input, camera capture, Unity physics raycasts. Station clips start at checkpoints.
+01 Small floating grass island | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+02 Large floating fortress island | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+03 Broken floating island | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+04 Floating garden island | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+05 Precision stepping-stone chain | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.44 m
+06 Intact stone bridge | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+07 Ruined bridge | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.44 m
+08 Castle gatehouse | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+09 Fortress courtyard | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+10 Watchtower | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+11 Ancient ruined temple | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+12 Modular dungeon chamber | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+13 Clockwork machinery assembly | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+14 Moving platform demonstration | spawn ray hit Arrival | walked delta z=9.33 m | peak delta y=1.36 m
+15 Rotating platform demonstration | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.39 m
+16 Crumbling platform demonstration | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=0.01 m
+17 Vertical tower shaft | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+18 Guardian arena | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+19 Miniature magical planet | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+20 Distant curved floating kingdom | spawn ray hit Arrival | walked delta z=9.67 m | peak delta y=1.36 m
+14 Moving platform demonstration | deck rays 45/45 | render/collider bounds-centre error 0.0000 m | translation 0.18 m | rotation 0.0 degrees
+15 Rotating platform demonstration | deck rays 45/45 | render/collider bounds-centre error 0.0000 m | translation 0.00 m | rotation 42.5 degrees
+16 Crumbling platform demonstration | deck rays 45/45 | render/collider bounds-centre error 0.0000 m | translation 5.00 m | rotation 0.0 degrees
+Curved renderers: 26; enabled colliders on curved renderer objects: 0
+Continuous attempt without checkpoint changes: start z=-4.60, end z=240.42, target z=223.40

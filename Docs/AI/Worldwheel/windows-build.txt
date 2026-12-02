@@ -4,3 +4,8 @@ Result: Succeeded
 Errors: 0
 Warnings: 1
 Size: 104232178 bytes
+Windows launch: process stayed alive through the initialization probe from a temporary local system-drive copy.
+Graphics: D3D11, NVIDIA GeForce GTX 1660 Ti.
+Runtime initialized Input System and multithreaded PhysX; player log reached scene unload timing.
+Startup exception, scene-load failure or shader-error lines: 0
+Gameplay traversal was exercised in Unity Editor Play Mode.

@@ -15,3 +15,7 @@ All nine official listings displayed Free and the Standard Unity Asset Store EUL
 
 - Kevin Iglesias's Giant Monster Model has a flat-shaded golem variant and publishes 2022.3 URP compatibility. It includes no animations. An actual Unity 6 import is still needed. [Giant Monster Model - Golem](https://assetstore.unity.com/packages/3d/characters/humanoids/fantasy/giant-monster-model-golem-278960)
 - The free Stylized Fantasy Armory has chains, a wheel, workshop pieces and an arch with publisher-listed URP support. Consider selective decorative props if the studio archive lacks them. [Stylized Fantasy Armory](https://assetstore.unity.com/packages/3d/environments/fantasy/stylized-fantasy-armory-low-poly-3d-art-249203)
+
+Ancient City Ruins 1.0 completed its licensed download. A selective local import restored 487 dependency files with zero GUID conflicts or excluded serialized references. The selection includes horizontal ancient blocks, individual stone blocks and one vertical block. See the package manifest for exact paths. The published gallery build predates the ruins intake, so these files have separate readiness status and are absent from the gallery dependency closure.
+
+The [Undergrounds content leads](undergrounds-content-leads.csv) point to matching entries in the earlier intake catalogues. Favor grates, mechanism silhouettes and pipes as kitbash references. The industrial texture treatment can clash with Rowan's fantasy palette. Asset-specific compatibility remains as recorded in the original intake.
