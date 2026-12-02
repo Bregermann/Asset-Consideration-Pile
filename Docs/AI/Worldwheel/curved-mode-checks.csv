@@ -1,0 +1,6 @@
+mode,referencing_renderers,enabled_colliders,maximum_sampled_bend_metres,max_spiral_transition_metres,primary_frustum_inside_undeformed_bounds,alternate_frustum_inside_undeformed_bounds,primary_bent_centres_inside_frustum,alternate_bent_centres_inside_frustum,shadow_casting_renderers,lod_renderers
+ClassicRunner_Z_Positive,3,0,0.000,0.000,3,3,3,3,3,0
+CylindricalTower_Z,3,0,0.021,0.000,3,3,3,3,3,0
+LittlePlanet_Y,15,0,0.820,0.000,15,15,15,15,15,0
+SpiralHorizontal_Z_Positive,2,0,23.046,2.039,2,2,1,2,2,0
+SpiralVertical_Z_Positive,3,0,18.005,1.994,3,3,3,1,3,0

@@ -1,7 +1,7 @@
 # Asset selection
 
 1. **Polyquest**. Rock_Platform_A, Rock_Blocky_C, Cliff_K and Cliff_R cover island footings and cliff profiles. The [module source map](module-sources.tsv) identifies placements. Use studio-authored collision decks for precision traversal.
-2. **Studio castle and ruins**. The gatehouse, courtyard, crossing and temple fill the current architectural gap. Inspect Medieval Stronghold / Dwarven Town and Ancient City Ruins for replacement pieces when licensed archives finish downloading.
+2. **Studio castle and ruins**. The gatehouse, courtyard, crossing and temple fill the current architectural gap. Ancient City Ruins provides an owned stone-block source. Medieval Stronghold / Dwarven Town is still a candidate for replacement towers and gate pieces.
 3. **KayKit Dungeon Remastered**. The imported subset includes grates, rocky floors, foundations and broken tiles. Choose individual short-listed pieces from the prefab catalogue. The source archive contained 283 prefabs, of which 28 were selected for this intake.
 4. **Clockwork and platforming**. Studio-authored gears, supports and axles cover the first-pass silhouettes. Moving, rotating and crumbling decks are references for integrating the art with Rowan's existing gameplay architecture.
 5. **Curved World**. Use the five gallery materials for vistas. Keep real landings in the unbent traversal mesh.

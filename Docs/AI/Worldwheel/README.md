@@ -9,7 +9,7 @@ The Worldwheel Asset Gallery contains 20 modular prefabs under Assets/LunaWolf/W
 - [Rowan transfer](ROWAN_TRANSFER.md)
 - [Technical findings](compatibility.md)
 
-The search covered the historical master inventory with 2,121 data rows, its November 16 sheet, November 22 ownership workbook, ACP ownership records, Unity archives and the authenticated Editor's entitlement list. No money was spent and no new entitlement was claimed. KayKit Dungeon Remastered was downloaded through the existing entitlement and selectively imported. Licensed source archives remain in the owning Unity cache.
+The search covered the historical master inventory with 2,121 data rows, its November 16 sheet, November 22 ownership workbook, ACP ownership records, Unity archives and the authenticated Editor's entitlement list. No money was spent and no new entitlement was claimed. KayKit Dungeon Remastered and Ancient City Ruins were downloaded through existing entitlements and selectively imported. The licensed ruins arrived after gallery construction. The gallery itself uses the sources identified in its dependency closure. Licensed source archives remain in the owning Unity cache.
 
 ## Validation and media
 
