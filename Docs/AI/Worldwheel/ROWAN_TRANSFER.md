@@ -7,3 +7,5 @@
 5. Keep the gallery walker and vendor demos out of production scenes. Validate Rowan's exact shaders, fog, snapping and lighting before approving the aesthetic. KayKit is a separately audited floor and grate source. Use the prefab catalogue to restore only the candidates you select.
 
 The tests use the isolated Unity project inside ACP at UserSettings/MovingViolationIntake/CurvedWorldLab. The external tracked Transfer tree allows the documentation checkout to open without importing files whose licensed dependencies are absent.
+
+Ancient City Ruins is an optional source for selected blocks and ornaments. [Its separate inventory](ruins-prefab-audit.csv) includes paths, GUIDs, material and mesh references, measured bounds and component collider counts. Restore from the licensed archive if selected. This package is outside the published gallery's required closure.
