@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "studio": "Luna Wolf Studios",
+  "confirmedOn": "2026-12-02",
+  "entitlements": [
+    {
+      "assetStoreId": 350084,
+      "name": "Floating Islands - Vol. 1",
+      "publisher": "Mid Moon Studio",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/environments/floating-islands-vol-1-350084",
+      "owned": true,
+      "priceUsd": 0,
+      "license": "Standard Unity Asset Store EULA",
+      "verification": "Added to My Assets confirmed in Brave"
+    },
+    {
+      "assetStoreId": 412828,
+      "name": "Cute Magic - SkyIsland Pack Free 01",
+      "publisher": "Cute Magic",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/environments/cute-magic-skyisland-pack-free-01-412828",
+      "owned": true,
+      "priceUsd": 0,
+      "license": "Standard Unity Asset Store EULA",
+      "verification": "Added to My Assets confirmed in Brave"
+    },
+    {
+      "assetStoreId": 424964,
+      "name": "WOODLAND - FREE - Low Poly Modular Castle Kit",
+      "publisher": "ForgeWorks",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/environments/fantasy/woodland-free-low-poly-modular-castle-kit-424964",
+      "owned": true,
+      "priceUsd": 0,
+      "license": "Standard Unity Asset Store EULA",
+      "verification": "Added to My Assets confirmed in Brave"
+    },
+    {
+      "assetStoreId": 425560,
+      "name": "WOODLAND - FREE - Low Poly Medieval Ruins: Stone & Rubble",
+      "publisher": "ForgeWorks",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/props/exterior/woodland-free-low-poly-medieval-ruins-stone-rubble-425560",
+      "owned": true,
+      "priceUsd": 0,
+      "license": "Standard Unity Asset Store EULA",
+      "verification": "Added to My Assets confirmed in Brave"
+    },
+    {
+      "assetStoreId": 413300,
+      "name": "EMBERHOLD - FREE - Low Poly Modular Dungeon Kit",
+      "publisher": "ForgeWorks",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/environments/dungeons/emberhold-free-low-poly-modular-dungeon-kit-413300",
+      "owned": true,
+      "priceUsd": 0,
+      "license": "Standard Unity Asset Store EULA",
+      "verification": "Added to My Assets confirmed in Brave"
+    },
+    {
+      "assetStoreId": 282498,
+      "name": "Medieval Castle - Modular",
+      "publisher": "Advance Studios",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/environments/fantasy/medieval-castle-modular-282498",
+      "owned": true,
+      "priceUsd": 0,
+      "license": "Standard Unity Asset Store EULA",
+      "verification": "Added to My Assets confirmed in Brave"
+    },
+    {
+      "assetStoreId": 402090,
+      "name": "Low Poly - Modular Medieval Kit",
+      "publisher": "RadySan Art",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/environments/fantasy/low-poly-modular-medieval-kit-402090",
+      "owned": true,
+      "priceUsd": 0,
+      "license": "Standard Unity Asset Store EULA",
+      "verification": "Added to My Assets confirmed in Brave"
+    },
+    {
+      "assetStoreId": 109065,
+      "name": "Altar Ruins Free",
+      "publisher": "Underhill Labz",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/environments/fantasy/altar-ruins-free-109065",
+      "owned": true,
+      "priceUsd": 0,
+      "license": "Standard Unity Asset Store EULA",
+      "verification": "Added to My Assets confirmed in Brave"
+    },
+    {
+      "assetStoreId": 210483,
+      "name": "Low Poly Flying Sci Fi Island City",
+      "publisher": "Mnostva Art",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/environments/sci-fi/low-poly-flying-sci-fi-island-city-210483",
+      "owned": true,
+      "priceUsd": 0,
+      "license": "Standard Unity Asset Store EULA",
+      "verification": "Added to My Assets confirmed in Brave"
+    }
+  ]
+}

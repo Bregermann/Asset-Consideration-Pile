@@ -7,7 +7,7 @@
 5. **Curved World**. Use the five gallery materials for vistas. Keep real landings in the unbent traversal mesh.
 6. **Guardian lead**. The historical inventory surfaced Mini Legion Rock Golem PBR HP Polyart (94707). The demo uses an unrigged stone stand-in. Undergrounds and seven component entitlements and caches were found. Their complete payloads remain candidates for separate visual inspection.
 
-The authenticated Editor returned no entitlement for the nine requested free listings. The tested entitlement claim redirected to Unity ID sign-in in the storefront. See the [manifest](asset-manifest.csv) for each exact ID and URL. None of the nine were imported.
+All nine requested free listings were claimed through the signed-in Brave storefront on 2026-12-02. Unity confirmed the additions to My Assets. The package manifest tracks archive and import verification separately.
 
 All nine official listings displayed Free and the Standard Unity Asset Store EULA. Their payload dependencies remain unverified while access is pending.
 
