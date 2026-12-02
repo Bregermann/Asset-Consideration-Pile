@@ -1,0 +1,6 @@
+Editor: 6000.4.10f1
+Target: StandaloneWindows64
+Result: Succeeded
+Errors: 0
+Warnings: 1
+Size: 104232178 bytes

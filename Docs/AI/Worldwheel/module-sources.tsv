@@ -1,0 +1,58 @@
+module	dependency	intent
+01 Small floating grass island	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+02 Large floating fortress island	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+02 Large floating fortress island	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+02 Large floating fortress island	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+03 Broken floating island	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Blocky_C.prefab	Decoration only
+04 Floating garden island	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+04 Floating garden island	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Blocky_C.prefab	Decoration only
+04 Floating garden island	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Blocky_C.prefab	Decoration only
+04 Floating garden island	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Blocky_C.prefab	Decoration only
+04 Floating garden island	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Blocky_C.prefab	Decoration only
+04 Floating garden island	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Blocky_C.prefab	Decoration only
+04 Floating garden island	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Blocky_C.prefab	Decoration only
+05 Precision stepping-stone chain	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+06 Intact stone bridge	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+06 Intact stone bridge	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Bridge_A.prefab	Decoration only
+07 Ruined bridge	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Blocky_C.prefab	Decoration only
+07 Ruined bridge	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Bridge_A.prefab	Decoration only
+08 Castle gatehouse	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+08 Castle gatehouse	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+08 Castle gatehouse	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+09 Fortress courtyard	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+09 Fortress courtyard	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+09 Fortress courtyard	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+10 Watchtower	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+11 Ancient ruined temple	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+11 Ancient ruined temple	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_R.prefab	Decoration only
+11 Ancient ruined temple	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_R.prefab	Decoration only
+12 Modular dungeon chamber	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+12 Modular dungeon chamber	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_R.prefab	Decoration only
+12 Modular dungeon chamber	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_R.prefab	Decoration only
+13 Clockwork machinery assembly	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+14 Moving platform demonstration	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+15 Rotating platform demonstration	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+16 Crumbling platform demonstration	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+17 Vertical tower shaft	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+18 Guardian arena	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+18 Guardian arena	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Blocky_C.prefab	Decoration only
+19 Miniature magical planet	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+19 Miniature magical planet	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+19 Miniature magical planet	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+19 Miniature magical planet	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+19 Miniature magical planet	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+19 Miniature magical planet	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+19 Miniature magical planet	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+19 Miniature magical planet	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+19 Miniature magical planet	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+19 Miniature magical planet	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+20 Distant curved floating kingdom	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+20 Distant curved floating kingdom	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+20 Distant curved floating kingdom	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+20 Distant curved floating kingdom	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+20 Distant curved floating kingdom	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+20 Distant curved floating kingdom	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Rocks_prefabs/Rock_Platform_A.prefab	Decoration only
+20 Distant curved floating kingdom	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+20 Distant curved floating kingdom	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+20 Distant curved floating kingdom	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only
+20 Distant curved floating kingdom	Assets/POLYBOX/Polyquest_Worlds_Full_Pack_Vol.1/models/models_standard/Cliffs_prefabs/Cliff_K.prefab	Decoration only

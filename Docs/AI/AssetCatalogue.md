@@ -43,3 +43,7 @@ The [Mall Sweet Mall installation report](MallSweetMall/MALL_SWEET_MALL_INSTALLA
 ## Curved World
 
 [Curved World 2026.1](CurvedWorld/README.md) is verified owned and installed locally in the Universal edition. The studio gallery includes 11 bend-family configurations, PSX-style URP materials, runtime observations and a [selective Rowan transfer](CurvedWorld/ROWAN_TRANSFER.md).
+
+## Worldwheel floating kingdom
+
+[Worldwheel](Worldwheel/README.md) indexes modular island, fortress, ancient ruin, dungeon and clockwork assemblies. Use [Rowan's transfer guide](Worldwheel/ROWAN_TRANSFER.md), the [prefab catalogue](Worldwheel/prefab-catalogue.csv) and the [package manifest](Worldwheel/asset-manifest.csv) to find exact assets and confirm availability.

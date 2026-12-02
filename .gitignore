@@ -182,3 +182,9 @@ InitTestScene*.unity*
 /Assets/Amazing Assets.meta
 /Assets/LunaWolf/CurvedWorldGallery/
 /Assets/LunaWolf/CurvedWorldGallery.meta
+
+# Worldwheel published transfer has licensed GUID dependencies.
+/Assets/LunaWolf/WorldwheelAssetGallery/
+/Assets/LunaWolf/WorldwheelAssetGallery.meta
+/Assets/KayKit/Packs/KayKit - Dungeon Remastered Pack (for Unity)/
+/Assets/KayKit/Packs/KayKit - Dungeon Remastered Pack (for Unity).meta
