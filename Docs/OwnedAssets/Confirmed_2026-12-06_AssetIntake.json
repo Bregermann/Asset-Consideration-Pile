@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "studio": "Luna Wolf Studios",
+  "confirmedByOwner": "2026-12-06",
+  "ownershipEvidence": "User-provided Unity My Assets screenshot dated December 6, 2026. Exact IDs and full product titles matched against Unity Asset Store listings.",
+  "entitlements": [
+    {
+      "assetStoreId": 77575,
+      "name": "Flying Mage AnimSet",
+      "publisher": "wemakethegame",
+      "acquisitionDate": "2026-12-06",
+      "lastReleaseDate": "2026-11-24",
+      "versionAtConfirmation": "1.22.0",
+      "size": "113.5 MB",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/animations/flying-mage-animset-77575",
+      "owned": true,
+      "downloaded": null,
+      "installed": null,
+      "validated": null,
+      "guidance": "Rowan airborne mages, enemies, boss spells, hovering, takeoff and landing; verify rig, root motion, timings and compatibility before use."
+    },
+    {
+      "assetStoreId": 273928,
+      "name": "Hierarchy Designer",
+      "publisher": "Pedro Verpha",
+      "acquisitionDate": "2026-12-06",
+      "lastReleaseDate": "2026-09-21",
+      "versionAtConfirmation": "3.2.3",
+      "size": "1.1 MB",
+      "sourceUrl": "https://assetstore.unity.com/packages/tools/utilities/hierarchy-designer-273928",
+      "owned": true,
+      "downloaded": null,
+      "installed": null,
+      "validated": null,
+      "guidance": "Editor-only hierarchy organization for all Unity projects. Verify Unity version and extension seat. Do not change gameplay hierarchies unnecessarily; exclude from runtime."
+    },
+    {
+      "assetStoreId": 194338,
+      "name": "Real Landscapes - Valley Forest",
+      "publisher": "TriForge Assets",
+      "acquisitionDate": "2026-12-06",
+      "lastReleaseDate": "2026-10-17",
+      "versionAtConfirmation": "1.3.2",
+      "size": "4.7 GB",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/environments/landscapes/real-landscapes-valley-forest-194338",
+      "owned": true,
+      "downloaded": null,
+      "installed": null,
+      "validated": null,
+      "guidance": "Highest priority for Interstate Virginia mountain forests, roadside vegetation and natural detail. Publisher lists Unity 6 URP/HDRP compatibility, wind and snow. Selectively import only needed content; profile LODs, culling and memory, and preserve existing weather/streaming. Rowan use requires PSX art-style adaptation."
+    },
+    {
+      "assetStoreId": 3996,
+      "name": "Grimoire Style Book",
+      "publisher": "Robotic Rainbow Studios",
+      "acquisitionDate": "2026-12-05",
+      "lastReleaseDate": "2018-04-04",
+      "versionAtConfirmation": "1.0",
+      "size": "428.0 KB",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/props/grimoire-style-book-3996",
+      "owned": true,
+      "downloaded": null,
+      "installed": null,
+      "validated": null,
+      "guidance": "Rowan spellbook, altar, lore and displayable collectible art; open-book model only. Verify legacy material compatibility, dimensions and integration."
+    },
+    {
+      "assetStoreId": 115415,
+      "name": "QA Books",
+      "publisher": "QAtmo",
+      "acquisitionDate": "2026-12-05",
+      "lastReleaseDate": "2020-03-02",
+      "versionAtConfirmation": "1.0",
+      "size": "50.3 MB",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/props/interior/qa-books-115415",
+      "owned": true,
+      "downloaded": null,
+      "installed": null,
+      "validated": null,
+      "guidance": "TidyCore Mall Sweet Mall bookstore and shelves; Rowan libraries and house decoration; modern interiors elsewhere. Check legacy materials, atlas, separate movable book geometry, overlap, collisions and scale."
+    },
+    {
+      "assetStoreId": 3356,
+      "name": "Mobile Books",
+      "publisher": "VIS Games",
+      "acquisitionDate": "2026-12-05",
+      "lastReleaseDate": "2025-04-17",
+      "versionAtConfirmation": "2.1",
+      "size": "1015.8 KB",
+      "sourceUrl": "https://assetstore.unity.com/packages/3d/props/interior/mobile-books-3356",
+      "owned": true,
+      "downloaded": null,
+      "installed": null,
+      "validated": null,
+      "guidance": "Lightweight books for Mall Sweet Mall bookstore and sorting, Rowan book clutter, libraries and home displays. Inspect actual contents and confirm target URP, scale and colliders."
+    }
+  ],
+  "previouslyConfirmed": [
+    {
+      "assetStoreId": 257148,
+      "name": "VFX Ultra Bundle",
+      "confirmedByOwner": "2026-12-04",
+      "owned": true,
+      "duplicateDoNotAdd": true,
+      "note": "Built-in edition; separate URP variant 257146 remains unconfirmed."
+    }
+  ],
+  "accountSnapshot": {
+    "date": "2026-12-06",
+    "reportedUnityAssetCount": 2270,
+    "priorSnapshot": {
+      "date": "2026-12-02",
+      "count": 2244
+    },
+    "difference": 26,
+    "fullyReconciled": false,
+    "supplementalRecordCount": 130,
+    "note": "Only six newly identified listings in this screenshot; do not infer remaining IDs or acquisition method."
+  },
+  "projectGuidance": {
+    "acp": "Reconcile the six exact IDs into the shared ownership baseline and Infinite Toolbox/master; preserve prior confirmations, do not duplicate existing listings, never claim unverified variants. Ownership intake only: no purchases or mass downloads/imports.",
+    "rowan": "Evaluate Flying Mage AnimSet for existing magic combat and enemies; all three book assets for lore, libraries, house decoration and treasure systems. Valley Forest only where artistically appropriate after PSX material adaptation. Preserve existing combat, movement, art direction and roadmap.",
+    "interstate": "Evaluate Valley Forest for Virginia-first forest and mountain scenery; profile vegetation and coordinate WeatherADE/Weather Maker. Keep hierarchy extension editor-only. Books optional for businesses and homes.",
+    "tidyCore": "Evaluate QA Books and Mobile Books for 1998 mall bookstore and sortable display props; do not assume combined book arrangements are separately movable. Preserve two-player co-op and existing snap/placement logic.",
+    "lifelineRun": "Optional Valley Forest and interior books where relevant; no new implementation mandated.",
+    "jerseyDevil": "Hierarchy Designer may assist authorized editor organization; only original, independent presentation content where permitted; do not change original preservation/reconstruction."
+  },
+  "notes": "These are confirmed owner entitlements, not installation, tested compatibility, additional license seats, or authorization to change current scope. Preserve the explicit exclusion of the unpurchased Humble Bundle. The latest reported asset count is an observation, not a completed account reconciliation."
+}
